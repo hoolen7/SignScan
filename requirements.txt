@@ -1,0 +1,11 @@
+# Tested with Python 3.8 and the versions below
+torch==1.13.1
+diffusers==0.11.1
+transformers==4.34.0
+huggingface_hub==0.17.3
+accelerate==0.20.3
+numpy>=1.20,<2
+scipy>=1.7
+pillow>=9
+# Only for TAG-WM*
+pycryptodome>=3.15
