@@ -1,6 +1,6 @@
 # SignScan
 
-**Training-free watermarking for localizing diffusion-inpainted regions under heavy JPEG compression**
+**Training-free watermarking for localizing diffusion-inpainted regions**
 
 Inpainting is a common AI editing function, which realistically regenerates a region of a photograph from a text prompt alone.
 Tampering with a photograph therefore no longer requires professional skills, which raises risks such as spreading disinformation and fabricating evidence.
